@@ -1,0 +1,78 @@
+{
+  "aliases": {
+    "CH04": [
+      "Dumbbell press",
+      "Dumbell press",
+      "DB press",
+      "Dumbbell bench press"
+    ],
+    "SH03": [
+      "Dumbbell shoulder press",
+      "Dumbell shoulder press"
+    ],
+    "BA33": [
+      "Dumbbell shrugs",
+      "Dumbull shrugs",
+      "Dumbell shrugs",
+      "DB shrugs"
+    ]
+  },
+  "exercises": [
+    {
+      "version": 1,
+      "id": "FO_FARMER_WALK",
+      "name": "Farmer\u2019s walk",
+      "aliases": [
+        "Farmers walk",
+        "Farmer's walk",
+        "Farmer carry",
+        "Farmers carry",
+        "Dumbbell farmer walk"
+      ],
+      "equipment": [
+        [
+          "Dumbbells"
+        ],
+        [
+          "Kettlebells"
+        ],
+        [
+          "Farmer carry handles"
+        ]
+      ],
+      "primary": [
+        "Forearm grip muscles",
+        "Trapezius"
+      ],
+      "secondary": [
+        "Abdominals",
+        "Obliques",
+        "Gluteals",
+        "Quadriceps",
+        "Calves"
+      ],
+      "primaryRegions": [
+        "Forearms",
+        "Back"
+      ],
+      "secondaryRegions": [
+        "Core",
+        "Glutes",
+        "Quadriceps",
+        "Calves"
+      ],
+      "movement": "loaded carry",
+      "kind": "compound",
+      "unilateral": false,
+      "mode": "loadedTimed",
+      "weightLabel": "Per hand",
+      "instructions": [
+        "Stand between two equally loaded weights; brace and lift them with a stable hip hinge.",
+        "Walk with short controlled steps, arms at your sides and torso upright.",
+        "Log the carry duration in seconds and the load of one hand.",
+        "Stop under control and lower the weights with a hip hinge."
+      ],
+      "custom": false
+    }
+  ]
+}

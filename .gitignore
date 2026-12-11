@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+*.tsbuildinfo
+
+.wrangler/
+.env.*
+!.env.example
+*backup*.json
+!package-lock.json
+*.pem
+*.key
+*.log
+.animation-registration.lock

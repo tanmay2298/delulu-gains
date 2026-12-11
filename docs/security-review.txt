@@ -1,0 +1,46 @@
+DELULU GAINS — PUBLIC SOURCE / SELF-HOSTING SECURITY REVIEW
+Date: 2026-12-11
+Scope: repository source, generated static deployment, import/restore, local storage, optional Drive backup, PWA lifecycle, release contents.
+
+RESULT
+The local release is prepared for public source sharing under MIT, subject to the deployment/device checks below. This is an engineering review with adversarial tests, not independent penetration-test certification or legal clearance.
+This report describes the review before publication. Subsequent deployments/publication do not expand the testing scope described here.
+
+VERIFIED
+- Production build and all 69 tests passed, including the user's real export via a private environment-supplied path. Plans, workouts, session records and settings survived restore/reopen under the updated schema.
+- Current npm audit reports zero known vulnerabilities. This is an advisory check, not proof that dependencies are vulnerability-free.
+- Basic source credential-pattern scan found no matching private keys or common token formats. No Git history exists in this workspace; a later repository's history requires separate inspection.
+- Imported HTML is escaped by React in the tested rendering path. Malformed restores and prototype-polluting extra fields fail before replacement writes. No script execution or Object.prototype pollution was demonstrated.
+- Local persistence, restore rollback, cloud-backup failure handling and active-session update deferral have automated coverage.
+- Separate IndexedDB database instances were tested for isolation. Browser same-origin storage isolation is relied upon, not reimplemented. Same browser profile plus same origin shares the same data, intentionally.
+- Final static output is approximately 0.85 MB. No animation directories, prototypes, personal exports, environment files or developer state are included in the release package.
+
+CHANGES
+1. Removed exercise animation component, catalog, playback logic, images, prototypes, generation tools, prompts and historical private audit files from the distributable source tree. Temporary preserved originals are outside the repository, not a durable backup. Instructions and original SVG diagrams remain.
+2. Added CSP, frame-ancestors 'none', X-Frame-Options DENY, nosniff, restrictive capability policy and referrer policy in Cloudflare Pages headers. Google Identity Services endpoints are explicitly allowed; inline styles remain permitted for React UI styling. Inline/eval scripts are not allowed.
+3. Removed the on-demand image cache. Activating the new service worker deletes the retired media cache and returns 410 for retired media/prototype paths it controls. Older app shells are pruned to one previous shell when there is at most one controlled window; multiple open tabs defer pruning for compatibility. No arbitrary network responses are added to the cache.
+4. Worker activation messages now require a same-origin client source. UI continues blocking activation during an active session.
+5. File and Drive snapshot reads have a 50 MB byte limit; streamed Drive responses are checked even without Content-Length. Added nested metadata limits. Actual existing export compatibility verified.
+6. Fixed inherited-property lookup in imported exercise mapping with a null-prototype record. Reserved IDs such as constructor now import safely.
+7. Google reconnect and ownership changes are blocked while a backup is in flight, preventing an ongoing operation from switching to a newly connected account. Mocked regression test included. This does not make Drive ownership atomic across multiple devices.
+8. Added MIT license, runtime dependency notices, SECURITY.md, deploy instructions and expanded ignore rules. Removed personal filesystem paths, original private chat link, production-site identity from public documentation. Cloudflare configuration carries no account binding or credentials. Google Drive is opt-in and needs each self-hoster's own OAuth setup.
+
+RESIDUAL RISKS / REQUIRED MANUAL CHECKS
+- Verify production response headers after each deployment and run installed iPhone/Android offline/reload/picker checks. The mobile navigation layout fix is included but not physically device-tested here.
+- Test real Google OAuth/consent, expired authorization and Drive restore in the self-hoster's project. Tests use mocked network responses. No user's Google account or Cloudflare account permissions were penetration-tested.
+- Origin/browser-profile separation is not user authentication. Shared devices expose local data to others using that profile. Data and exports are plain JSON/IndexedDB, not app-encrypted.
+- Anyone controlling the hosted JavaScript or a privileged browser extension can access that origin's local data. Protect GitHub/Cloudflare/Google accounts with MFA, restricted permissions and review of deployed code.
+- Valid large imports can still be expensive on low-memory phones; limits reduce resource abuse but parsing is currently on the main thread.
+- Drive ownership is a best-effort single-phone safeguard; concurrent device writes can race. No multi-device synchronization guarantee.
+- Removing files from a new deployment does not erase old Cloudflare deployment URLs, old source commits, forks, downloads or devices not yet updated. Inspect/delete old deployments and any existing repository history separately if removing prior public media is necessary.
+- No guarantee of comprehensive legal clearance is made for code, data or graphics. Previously generated exercise media is excluded. Third-party packages retain their licenses. AI-assisted text does not imply endorsement by exercise organizations.
+
+REPRODUCTION
+npm ci
+npm test
+npm audit
+Optional: VERIFY_BACKUP_PATH=/private/path/export.json npm test
+New checks are in tests/importIO.test.ts, tests/security-review.test.tsx, tests/release.test.ts and the expanded storage/backup/PWA suites.
+
+PUBLICATION
+Use only the cleaned source package or carefully reviewed source files, never upload the entire working directory. Do not include node_modules, dist, .wrangler, private backups, .env files or the temporary media archive. Enable GitHub private vulnerability reporting, protect the default branch, and do not give untrusted PR workflows deployment secrets.
