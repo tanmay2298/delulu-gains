@@ -1,10 +1,35 @@
 # Delulu Gains
 
-A private, offline-first workout logger that you can host on your own Cloudflare Pages account. React, TypeScript, Vite and Dexie/IndexedDB. No application backend, shared workout database, subscription or exercise API is required.
+**Your workouts. Your pace. Your data.**
+
+Build a plan, log your sets, and pick up where you left off. Delulu Gains keeps your training simple, with no subscription or required account.
+
+It's a **Progressive Web App (PWA) for iOS and Android**: add it to your home screen from Safari on iPhone or Chrome on Android. Open it once online, then use your saved plans offline—even when the gym's reception lets you down.
 
 [Host your own copy](#deploy-your-own-copy) · [Security](SECURITY.md) · [Health disclaimer](DISCLAIMER.md) · [MIT license](LICENSE)
 
+## Why I built it
+
+I got tired of paying $100+ a year for workout app subscriptions. I wanted a simple way to build my own plans, remember what I lifted last time, and track my progress—without another recurring bill.
+
+So I built Delulu Gains: a workout tracker that keeps my history on my phone, works offline, and lets me back up my data. I made it open source so you can use it, change it, or host your own copy on Cloudflare Pages. No subscription required.
+
+- **Make it yours:** choose a template or build a plan with your own exercises, supersets and drop sets.
+- **Focus on the next set:** see your previous results, log a set, and let the rest timer run.
+- **Keep your progress:** resume unfinished workouts and review your history and records.
+- **Stay in control:** export your data and self-host your own copy. No shared workout database.
+
 ## Feature demo: try a workout
+
+### A look inside
+
+<p>
+  <img src="docs/screenshots/today.png" width="250" alt="Today screen showing the next full-body workout and workout rotation" />
+  <img src="docs/screenshots/plans.png" width="250" alt="Plans screen with an editable active plan and workout templates" />
+  <img src="docs/screenshots/workout.png" width="250" alt="Active workout with expandable exercise cards and load and repetition controls" />
+</p>
+
+**Today · Plans · Workout logging** — screenshots of the app at a mobile viewport, using a fresh demo session. No personal workout history is shown.
 
 To try these features, run locally or deploy your own copy. Your workout data stays in your own browser.
 
@@ -41,6 +66,8 @@ No exercise animation media, central account database, estimated 1RM, calorie tr
 5. When an update is available during a workout, use **Resume workout → Finish workout** first. **Finish early** saves completed work and advances the rotation. Then tap **Update app**. You can continue training and update later instead.
 
 ## Run locally
+
+Built with React, TypeScript, Vite and Dexie/IndexedDB. No application backend or exercise API is required.
 
 Use Node 24 (see `.nvmrc`).
 
