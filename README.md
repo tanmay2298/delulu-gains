@@ -6,7 +6,7 @@ Build a plan, log your sets, and pick up where you left off. Delulu Gains keeps 
 
 It's a **Progressive Web App (PWA) for iOS and Android**: add it to your home screen from Safari on iPhone or Chrome on Android. Open it once online, then use your saved plans offline—even when the gym's reception lets you down.
 
-[Host your own copy](#deploy-your-own-copy) · [Security](SECURITY.md) · [Health disclaimer](DISCLAIMER.md) · [MIT license](LICENSE)
+[**Host your own copy →**](#deploy-your-own-copy) · [Screenshots](#a-look-inside) · [Security](SECURITY.md) · [Health disclaimer](DISCLAIMER.md) · [MIT license](LICENSE)
 
 ## Why I built it
 
@@ -31,7 +31,7 @@ So I built Delulu Gains: a workout tracker that keeps my history on my phone, wo
 
 **Today · Plans · Workout logging** — screenshots of the app at a mobile viewport, using a fresh demo session. No personal workout history is shown.
 
-To try these features, run locally or deploy your own copy. Your workout data stays in your own browser.
+To try these features, [run locally](#run-locally) or [deploy your own copy](#deploy-your-own-copy). No sign-up is required. Anything you log is saved in your own browser. Export data you want to keep before clearing site data or changing deployments.
 
 | Step | What to try | What you will see |
 | --- | --- | --- |
