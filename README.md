@@ -24,10 +24,12 @@ So I built Delulu Gains: a workout tracker that keeps my history on my phone, wo
 ### Watch the 35-second overview
 
 <a href="https://github.com/tanmay2298/delulu-gains/raw/refs/heads/main/docs/media/delulu-gains-demo.mp4">
-  <img src="docs/media/demo-cover.jpg" width="360" alt="Watch the Delulu Gains overview: from paying for subscriptions to building a personal workout tracker" />
+  <img src="docs/media/demo-preview.gif" width="360" alt="Animated Delulu Gains preview: from paying for subscriptions to building a personal workout tracker" />
 </a>
 
-**[▶ Watch / download the video (MP4)](https://github.com/tanmay2298/delulu-gains/raw/refs/heads/main/docs/media/delulu-gains-demo.mp4)** — 281 exercises, muscle targets, preset and custom plans, set logging, rest timers and progress tracking.
+**[▶ Watch the full video with music (MP4)](https://github.com/tanmay2298/delulu-gains/raw/refs/heads/main/docs/media/delulu-gains-demo.mp4)** — 281 exercises, muscle targets, preset and custom plans, set logging, rest timers and progress tracking.
+
+The preview above loops silently. The full video includes music.
 
 The video uses illustrative app screens with sample data, AI-generated gym visuals and an original instrumental. It contains no personal workout history. [Media details](docs/media/README.md).
 

@@ -1,6 +1,6 @@
 # Demo video
 
-`delulu-gains-demo.mp4` is the approved 35-second promotional overview of Delulu Gains: H.264 video, AAC audio, 1080 × 1350, 30 fps. `demo-cover.jpg` is a frame from that video.
+`delulu-gains-demo.mp4` is the approved 35-second promotional overview of Delulu Gains: H.264 video, AAC audio, 1080 × 1350, 30 fps. `demo-cover.jpg` is a frame from that video. `demo-preview.gif` is a silent, infinitely looping version of the full video, sized at 432 × 540 and 10 fps for the GitHub README.
 
 - Gym scenes use original AI-generated still images of a fictional adult, animated with camera moves. They are not live-action footage or a customer endorsement.
 - App screens are illustrative motion graphics with sample values. Muscle diagrams use the app's original SVG artwork. Sample progress is not a promised training outcome.
@@ -8,4 +8,4 @@
 - The video links to the public GitHub repository only. It contains no personal workout history, private deployment URL, phone home screen or private recording metadata.
 - These project-created media assets are covered by the repository's MIT license to the extent rights exist. This is provenance information, not a guarantee of exclusive rights or legal clearance.
 
-Only the final video and cover are included here. Editing drafts and private source recordings are not published.
+Only the final video, animated preview and cover are included here. Editing drafts and private source recordings are not published.
