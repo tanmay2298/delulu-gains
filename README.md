@@ -6,7 +6,7 @@ Build a plan, log your sets, and pick up where you left off. Delulu Gains keeps 
 
 It's a **Progressive Web App (PWA) for iOS and Android**: add it to your home screen from Safari on iPhone or Chrome on Android. Open it once online, then use your saved plans offline—even when the gym's reception lets you down.
 
-[**Host your own copy →**](#deploy-your-own-copy) · [Screenshots](#a-look-inside) · [Security](SECURITY.md) · [Health disclaimer](DISCLAIMER.md) · [MIT license](LICENSE)
+[**Host your own copy →**](#deploy-your-own-copy) · [Video](#watch-the-35-second-overview) · [Screenshots](#a-look-inside) · [Security](SECURITY.md) · [Health disclaimer](DISCLAIMER.md) · [MIT license](LICENSE)
 
 ## Why I built it
 
@@ -20,6 +20,16 @@ So I built Delulu Gains: a workout tracker that keeps my history on my phone, wo
 - **Stay in control:** export your data and self-host your own copy. No shared workout database.
 
 ## Feature demo: try a workout
+
+### Watch the 35-second overview
+
+<a href="https://github.com/tanmay2298/delulu-gains/raw/refs/heads/main/docs/media/delulu-gains-demo.mp4">
+  <img src="docs/media/demo-cover.jpg" width="360" alt="Watch the Delulu Gains overview: from paying for subscriptions to building a personal workout tracker" />
+</a>
+
+**[▶ Watch / download the video (MP4)](https://github.com/tanmay2298/delulu-gains/raw/refs/heads/main/docs/media/delulu-gains-demo.mp4)** — 281 exercises, muscle targets, preset and custom plans, set logging, rest timers and progress tracking.
+
+The video uses illustrative app screens with sample data, AI-generated gym visuals and an original instrumental. It contains no personal workout history. [Media details](docs/media/README.md).
 
 ### A look inside
 
