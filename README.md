@@ -116,6 +116,10 @@ The `name` in `wrangler.toml` is a placeholder project name, not credentials or 
 
 Cloudflare documentation: [Git integration](https://developers.cloudflare.com/pages/get-started/git-integration/) and [build configuration](https://developers.cloudflare.com/pages/configuration/build-configuration/).
 
+## Troubleshooting
+
+Settings includes **Export diagnostics** and **Clear diagnostics**. Up to 100 local error records are retained for seven days, with build timestamps, error types, numeric code locations, and coarse browser/platform details in exports. Error messages, full stacks, URLs, workout contents and credentials are excluded. Nothing is uploaded automatically; review the JSON before sharing it with a bug report. Diagnostics are separate from workout backups and fall back to memory if browser storage is unavailable. A rendering-error recovery screen also provides export and reload controls. Reloading does not clear saved data, but an unsaved action may need repeating.
+
 ## How privacy works
 
 Workout data lives in IndexedDB in the current browser installation. Hosting the same static app does not create a shared user database. Separate origins and separate browser profiles have separate storage. People sharing the same browser profile and origin share its local app data: there is no app login or app-level encryption.
