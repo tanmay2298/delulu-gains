@@ -77,6 +77,10 @@ additions=json.loads(pathlib.Path('scripts/library-additions.json').read_text())
 for exercise in exercises:
  exercise['aliases']=list(dict.fromkeys(exercise['aliases']+additions['aliases'].get(exercise['id'],[])))
 exercises.extend(additions['exercises'])
+# Supplemental editable presets, maintained independently of the original source.
+preset_additions=json.loads(pathlib.Path('scripts/preset-additions.json').read_text())
+workouts.extend(preset_additions['workouts'])
+presets.extend(preset_additions['presets'])
 pathlib.Path('src/seed.json').write_text(json.dumps(dict(exercises=exercises,workouts=workouts,presets=presets),indent=2))
 pathlib.Path('docs/seed-review.json').write_text(json.dumps(dict(sourceExercises=len(rows),included=len(exercises),excluded=omitted,notes=['Stable source IDs retained. Optional weighted Russian twist split into CO23_WEIGHTED.','Broad region maps supplement canonical fine muscle names.','Equipment alternatives are OR arrays; members within an option are all required.','Rest defaults: 180s lower-rep compounds, 120s other compounds, 75s isolation, 60s holds.','Band exercises use repetition-only records; band tension is not a numeric assistance load.','Instructions are original concise movement cues, not imported clinical guidance.','No claim of external clinical or coaching review.']),indent=2))
 print(f'{len(exercises)} exercises; {len(workouts)} templates; {len(presets)} presets')

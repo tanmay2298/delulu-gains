@@ -1,0 +1,633 @@
+{
+  "workouts": [
+    {
+      "version": 1,
+      "id": "CUSTOM_3_DAY_1",
+      "name": "Day 1 \u2014 Chest, Shoulders, Triceps",
+      "entries": [
+        {
+          "id": "CUSTOM_3_DAY_1_CH05",
+          "exerciseId": "CH05",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_1_CH05_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_1_CH05_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_1_CH05_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_1_CH09",
+          "exerciseId": "CH09",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_1_CH09_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_1_CH09_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_1_CH09_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_1_CH12",
+          "exerciseId": "CH12",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_1_CH12_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_1_CH12_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_1_CH12_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_1_SH03",
+          "exerciseId": "SH03",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_1_SH03_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_1_SH03_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_1_SH03_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_1_SH08",
+          "exerciseId": "SH08",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_1_SH08_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_1_SH08_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_1_SH08_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_1_TR01",
+          "exerciseId": "TR01",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_1_TR01_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_1_TR01_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_1_TR01_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "id": "CUSTOM_3_DAY_2",
+      "name": "Day 2 \u2014 Back, Rear Delts, Biceps",
+      "entries": [
+        {
+          "id": "CUSTOM_3_DAY_2_BA05",
+          "exerciseId": "BA05",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_2_BA05_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_2_BA05_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_2_BA05_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_2_BA16",
+          "exerciseId": "BA16",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_2_BA16_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_2_BA16_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_2_BA16_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_2_BA12",
+          "exerciseId": "BA12",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_2_BA12_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_2_BA12_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_2_BA12_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_2_BA20",
+          "exerciseId": "BA20",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_2_BA20_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_2_BA20_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_2_BA20_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_2_SH16",
+          "exerciseId": "SH16",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_2_SH16_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_2_SH16_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_2_SH16_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_2_BI10",
+          "exerciseId": "BI10",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_2_BI10_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_2_BI10_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_2_BI10_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "id": "CUSTOM_3_DAY_3",
+      "name": "Day 3 \u2014 Legs, Abs",
+      "entries": [
+        {
+          "id": "CUSTOM_3_DAY_3_QU15",
+          "exerciseId": "QU15",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_3_QU15_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_3_QU15_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_3_QU15_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_3_QU01",
+          "exerciseId": "QU01",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_3_QU01_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_3_QU01_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_3_QU01_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_3_HA01",
+          "exerciseId": "HA01",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_3_HA01_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_3_HA01_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_3_HA01_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_3_QU11",
+          "exerciseId": "QU11",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_3_QU11_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_3_QU11_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_3_QU11_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_3_HA07",
+          "exerciseId": "HA07",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_3_HA07_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_3_HA07_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_3_HA07_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        },
+        {
+          "id": "CUSTOM_3_DAY_3_CO05",
+          "exerciseId": "CO05",
+          "sets": [
+            {
+              "id": "CUSTOM_3_DAY_3_CO05_0",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_3_CO05_1",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            },
+            {
+              "id": "CUSTOM_3_DAY_3_CO05_2",
+              "kind": "working",
+              "min": 8,
+              "max": 12,
+              "unit": "lb",
+              "rest": 120,
+              "drops": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "version": 1,
+      "id": "preset-custom-3-day",
+      "name": "Custom 3-day",
+      "description": "Chest, shoulders and triceps; back, rear delts and biceps; then legs and abs. Editable defaults: 3 \u00d7 8\u201312, 120s rest, no preset loads.",
+      "rotation": 0,
+      "workoutIds": [
+        "CUSTOM_3_DAY_1",
+        "CUSTOM_3_DAY_2",
+        "CUSTOM_3_DAY_3"
+      ]
+    }
+  ]
+}
